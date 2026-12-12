@@ -1,6 +1,6 @@
 updated_at,series_ticker,prop_family,fetch_ok,open_markets,mapped_markets,missing_game_map,missing_participant_key,error
-2026-12-11T10:06:42.003030+00:00,KXNFLRECYDS,receiving_yards,True,1437,1384,53,0,
-2026-12-11T10:06:42.003030+00:00,KXNFLREC,receptions,True,806,806,0,0,
-2026-12-11T10:06:42.003030+00:00,KXNFLRSHYDS,rushing_yards,True,578,557,21,0,
-2026-12-11T10:06:42.003030+00:00,KXNFLPASSYDS,passing_yards,True,244,227,17,0,
-2026-12-11T10:06:42.003030+00:00,KXNFLANYTD,player_tds,True,0,0,0,0,
+2026-12-12T03:18:35.099805+00:00,KXNFLRECYDS,receiving_yards,True,1553,1500,53,0,
+2026-12-12T03:18:35.099805+00:00,KXNFLREC,receptions,True,959,924,35,0,
+2026-12-12T03:18:35.099805+00:00,KXNFLRSHYDS,rushing_yards,True,638,617,21,0,
+2026-12-12T03:18:35.099805+00:00,KXNFLPASSYDS,passing_yards,True,244,227,17,0,
+2026-12-12T03:18:35.099805+00:00,KXNFLANYTD,player_tds,True,0,0,0,0,
